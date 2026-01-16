@@ -1,0 +1,62 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    width:100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(27deg,#0a0a0a,#3a4452);
+    /* 2 colors, thats why linear gradient */
+    /* background-image: url(bac.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position:center ; */
+}
+.calculator{
+    border:1px solid #252929;
+    padding: 20px;
+    border-radius: 16px;
+    background:rgb(152, 153, 181);
+   
+    box-shadow: -8px -8px 15px rgb(22, 21, 21);
+}
+input{
+    width:320px;
+    border: none;
+    padding :24px;
+    margin: 10px;
+   background: rgb(223, 223, 217);
+   box-shadow: 0px 3px 15px rgba(12, 14, 19, 0.5);
+   font-size: 40px;
+   text-align: right;
+   cursor: pointer;
+   color: rgb(55, 113, 163);
+   /* cursor pointer jb uspe jayega cursor tu uspe hath bn jayega */
+}
+input::placeholder{
+    color:rgb(37, 35, 32);
+}
+button{
+ border:none;
+ width:60px;
+ height: 60px;
+ margin: 10px;
+ border-radius: 50%;
+ background: transparent;
+ color:aliceblue;
+ font-size: 20px;
+ font-size: 20px;
+ cursor: pointer;
+ box-shadow: -8px -8px 15px rgb(42, 38, 38);
+}
+.equalBtn{
+    background-color: orange;
+}
+.operator{
+    color:aqua
+}
